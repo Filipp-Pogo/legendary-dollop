@@ -1,0 +1,15 @@
+node_modules
+dist
+.DS_Store
+.vercel
+
+# Local source/reference folders not needed for Vercel builds
+Hero Videos
+Photos
+WSC Website
+Coaches Headshots
+Golf Logo
+Tennis Logos
+
+# Local-only large media
+woodinville_sports_club_sora.mp4

@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-03-05T04:20:47.031Z",
+  "budget": {
+    "maxMainBundleKb": 80,
+    "maxJsPerRouteKb": 50,
+    "maxLcpImageKb": 900,
+    "maxTotalBlockingTimeMs": 120
+  },
+  "warningCount": 0,
+  "warnings": []
+}

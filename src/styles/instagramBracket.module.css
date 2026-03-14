@@ -1,0 +1,406 @@
+.IGBracket__page {
+  background: #1a1d21;
+  border-top: 1px solid rgba(231, 236, 244, 0.08);
+  padding: 88px 20px 96px;
+}
+
+.IGBracket__container {
+  margin: 0 auto;
+  max-width: 1440px;
+}
+
+.IGBracket__kicker {
+  color: #9aa3b3;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.48em;
+  margin: 0 0 16px;
+  text-transform: uppercase;
+}
+
+.IGBracket__title {
+  color: #f5f7fa;
+  font-family: Oswald, Arial, sans-serif;
+  font-size: clamp(2rem, 4.2vw, 3.65rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 0.95;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.IGBracket__subtitle {
+  color: #b9c2cf;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  line-height: 1.72;
+  margin: 18px 0 0;
+  max-width: 820px;
+}
+
+.IGBracket__grid {
+  display: grid;
+  gap: 18px;
+  margin-top: 38px;
+  position: relative;
+}
+
+.IGBracket__divider {
+  display: none;
+}
+
+.IGBracket__vsBadge {
+  display: none;
+}
+
+.IGBracket__side {
+  background: linear-gradient(180deg, rgba(31, 36, 44, 0.96), rgba(25, 29, 35, 0.98));
+  border: 1px solid rgba(236, 241, 247, 0.13);
+  border-radius: 14px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.IGBracket__sideHeader {
+  align-items: center;
+  border-bottom: 1px solid rgba(236, 241, 247, 0.11);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: space-between;
+  padding: 16px 18px;
+}
+
+.IGBracket__panelLabel {
+  color: #9aa3b3;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.31em;
+  margin: 0 0 6px;
+  text-transform: uppercase;
+}
+
+.IGBracket__handle {
+  color: #f3f6fb;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  margin: 0;
+}
+
+.IGBracket__openLink {
+  border-bottom: 1px solid transparent;
+  color: #3a8bff;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color 160ms ease, border-color 160ms ease;
+  white-space: nowrap;
+}
+
+.IGBracket__openLink:hover {
+  border-color: rgba(58, 139, 255, 0.55);
+  color: #74acff;
+}
+
+.IGBracket__slideCarousel {
+  padding: 14px;
+}
+
+.IGBracket__slideHeader {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.IGBracket__slideTitle {
+  color: #dce3ed;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.IGBracket__slideCounter {
+  color: #8f99ab;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.IGBracket__miniShell {
+  background: rgba(17, 21, 26, 0.52);
+  border: 1px solid rgba(236, 241, 247, 0.08);
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.IGBracket__mediaViewport {
+  border-radius: 10px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.IGBracket__mediaTrack {
+  display: flex;
+  transition: transform 240ms ease;
+  width: 100%;
+}
+
+.IGBracket__mediaFrame {
+  aspect-ratio: 4 / 3;
+  flex: 0 0 100%;
+  min-width: 100%;
+  overflow: hidden;
+}
+
+.IGBracket__mediaAnchor {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+.IGBracket__mediaImage {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.IGBracket__mediaFallback {
+  align-items: center;
+  background: linear-gradient(135deg, #18202a, #2b3340);
+  color: #dce3ed;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+
+.IGBracket__mediaFallbackTitle {
+  font-family: Inter, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.IGBracket__mediaFallbackLink {
+  border-bottom: 1px solid rgba(58, 139, 255, 0.4);
+  color: #8ab9ff;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.IGBracket__miniControls {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.IGBracket__miniControlBtn {
+  background: transparent;
+  border: 1px solid rgba(236, 241, 247, 0.24);
+  border-radius: 999px;
+  color: #b9c2cf;
+  cursor: pointer;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  padding: 7px 12px;
+  text-transform: uppercase;
+  transition: border-color 140ms ease, color 140ms ease;
+}
+
+.IGBracket__miniControlBtn:hover {
+  border-color: rgba(58, 139, 255, 0.55);
+  color: #e7eef9;
+}
+
+.IGBracket__miniDots {
+  align-items: center;
+  display: flex;
+  gap: 7px;
+  justify-content: center;
+}
+
+.IGBracket__miniDot {
+  background: rgba(239, 244, 250, 0.3);
+  border-radius: 999px;
+  display: inline-flex;
+  height: 7px;
+  width: 7px;
+}
+
+.IGBracket__miniDotActive {
+  background: #3a8bff;
+}
+
+.IGBracket__caption {
+  align-items: center;
+  border-bottom: 1px solid rgba(236, 241, 247, 0.1);
+  border-top: 1px solid rgba(236, 241, 247, 0.1);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 12px 2px;
+}
+
+.IGBracket__captionText {
+  color: #c8d0dd;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.IGBracket__captionLink {
+  border-bottom: 1px solid rgba(58, 139, 255, 0.4);
+  color: #83b4ff;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.IGBracket__controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.IGBracket__controlBtn {
+  background: transparent;
+  border: 1px solid rgba(236, 241, 247, 0.22);
+  border-radius: 8px;
+  color: #d5dce7;
+  cursor: pointer;
+  flex: 1;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  min-height: 38px;
+  text-transform: uppercase;
+  transition: border-color 140ms ease, color 140ms ease;
+}
+
+.IGBracket__controlBtn:hover {
+  border-color: rgba(58, 139, 255, 0.52);
+  color: #f2f6ff;
+}
+
+.IGBracket__sourceNote {
+  color: #7f8ba0;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  margin: 12px 4px 0;
+  text-transform: uppercase;
+}
+
+.IGBracket__emptyState {
+  border: 1px solid rgba(236, 241, 247, 0.2);
+  border-radius: 12px;
+  color: #c8d0dd;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.IGBracket__page button:focus-visible,
+.IGBracket__page a:focus-visible,
+.IGBracket__page [tabindex="0"]:focus-visible {
+  outline: 2px solid rgba(58, 139, 255, 0.9);
+  outline-offset: 2px;
+}
+
+@media (max-width: 560px) {
+  .IGBracket__caption {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .IGBracket__controls {
+    flex-direction: column;
+  }
+
+  .IGBracket__miniControls {
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+}
+
+@media (min-width: 1024px) {
+  .IGBracket__grid {
+    gap: 22px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .IGBracket__divider {
+    background: rgba(236, 241, 247, 0.12);
+    display: block;
+    height: calc(100% - 24px);
+    left: 50%;
+    position: absolute;
+    top: 12px;
+    transform: translateX(-0.5px);
+    width: 1px;
+    z-index: 1;
+  }
+
+  .IGBracket__vsBadge {
+    align-items: center;
+    background: #1f2530;
+    border: 1px solid rgba(236, 241, 247, 0.26);
+    border-radius: 999px;
+    color: #dce4f1;
+    display: inline-flex;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    height: 34px;
+    justify-content: center;
+    left: 50%;
+    letter-spacing: 0.3em;
+    position: absolute;
+    text-indent: 0.3em;
+    top: 18px;
+    transform: translateX(-50%);
+    width: 34px;
+    z-index: 2;
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "route": "/",
+    "performance": 59,
+    "lcpSeconds": 11.15,
+    "inpMs": null,
+    "cls": 0,
+    "tbtMs": 0
+  },
+  {
+    "route": "/tennis",
+    "performance": 62,
+    "lcpSeconds": 4.67,
+    "inpMs": null,
+    "cls": 0.0003,
+    "tbtMs": 5
+  },
+  {
+    "route": "/golf",
+    "performance": 60,
+    "lcpSeconds": 9.09,
+    "inpMs": null,
+    "cls": 0.0003,
+    "tbtMs": 0
+  },
+  {
+    "route": "/evaluation",
+    "performance": 64,
+    "lcpSeconds": 4.21,
+    "inpMs": null,
+    "cls": 0,
+    "tbtMs": 0
+  },
+  {
+    "route": "/apply",
+    "performance": 64,
+    "lcpSeconds": 4.21,
+    "inpMs": null,
+    "cls": 0,
+    "tbtMs": 0
+  }
+]

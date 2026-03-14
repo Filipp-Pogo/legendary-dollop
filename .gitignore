@@ -1,0 +1,8 @@
+.vercel
+node_modules
+Hero Videos/
+.cleanup-temp/
+dist/
+node_modules/
+src/assets/videos/.backup-originals/
+*.original.mp4

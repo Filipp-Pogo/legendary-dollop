@@ -215,17 +215,18 @@ export function GolfPage() {
                   className="font-[Inter] text-t1-text-secondary"
                   style={{ fontSize: "13px", fontWeight: 300, lineHeight: 1.8 }}
                 >
-                  Tier 1 Golf integrates TrackMan technology, TPI-certified
-                  physical screening, and structured competitive scheduling to
-                  develop complete golfers. Every metric is tracked, every
-                  session builds toward measurable improvement.
+                  Tier 1 Golf integrates Uneekor technologies, GSPro
+                  simulators, and structured competitive scheduling to develop
+                  complete golfers. Every metric is tracked, and every session
+                  builds toward measurable improvement across indoor, outdoor,
+                  and APL training environments.
                 </p>
                 <p
                   className="font-[Inter] text-t1-text-secondary"
                   style={{ fontSize: "13px", fontWeight: 300, lineHeight: 1.8 }}
                 >
-                  Led by Director James Okafor, the Golf program brings the
-                  same structured accountability model that defines Tier 1
+                  Led by Daniel Jarvie and Stella Kim, the Golf program brings
+                  the same structured accountability model that defines Tier 1
                   Tennis to competitive junior golf development.
                 </p>
               </motion.div>
@@ -238,10 +239,10 @@ export function GolfPage() {
                 className="grid grid-cols-2 gap-0 mt-12 border-t border-t1-border"
               >
                 {[
-                  { num: "10", label: "Academy Athletes" },
-                  { num: "3", label: "TPI Coaches" },
-                  { num: "5:1", label: "Player : Coach" },
-                  { num: "42", label: "Weeks/Year" },
+                  { num: "3", label: "Main Training Areas" },
+                  { num: "34", label: "Outdoor Bays" },
+                  { num: "4", label: "Indoor Simulators" },
+                  { num: "3.5", label: "Acres Of Short Game Area" },
                 ].map((s) => (
                   <div key={s.label} className="py-5 pr-6 border-b border-t1-border">
                     <span

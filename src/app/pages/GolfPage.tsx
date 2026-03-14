@@ -550,9 +550,16 @@ export function GolfPage() {
                 className="font-[Inter] text-[12px] text-t1-text-secondary mb-8"
                 style={{ fontWeight: 300, lineHeight: 1.7 }}
               >
-                The Full-Time Golf Academy is forming its founding class. Daily
-                structured training, APL integration, competition planning, and
-                full recruiting support — built from the ground up.
+                <span
+                  className="block font-[Oswald] text-t1-green-bright uppercase mb-3"
+                  style={{ fontSize: "1rem", fontWeight: 600, letterSpacing: "0.08em", lineHeight: 1.1 }}
+                >
+                  Only Full-Time Golf Program In The PNW
+                </span>
+                The Full-Time Golf Academy is forming its founding class with
+                daily structured training, APL integration, competition
+                planning, and full recruiting support built into the model from
+                the ground up.
               </motion.p>
             </div>
             <div className="lg:col-span-6 lg:col-start-7">
